@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tabla de marcadores 🎮</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>🎮 Tabla de marcadores</h1>
+    <p class="sub">Envía tu puntuación y mira el ranking.</p>
+
+    <form class="barra" method="post" action="/submit">
+      <input type="text" name="name" placeholder="Tu nombre" autocomplete="off" required>
+      <input type="number" name="score" placeholder="Puntos" required>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <ol class="ranking">
+      {{range .}}
+      <li class="rank-{{.Rank}}">
+        <span class="medalla">
+          {{if eq .Rank 1}}🥇{{else if eq .Rank 2}}🥈{{else if eq .Rank 3}}🥉{{else}}{{.Rank}}{{end}}
+        </span>
+        <span class="nombre">{{.Name}}</span>
+        <span class="puntos">{{.Score}}</span>
+      </li>
+      {{else}}
+      <li class="vacio">Todavía no hay puntuaciones. ¡Sé el primero!</li>
+      {{end}}
+    </ol>
+  </main>
+</body>
+</html>
