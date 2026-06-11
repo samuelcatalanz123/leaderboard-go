@@ -1,5 +1,9 @@
 # Tabla de marcadores (Go)
 
+[![CI](https://github.com/samuelcatalanz123/leaderboard-go/actions/workflows/ci.yml/badge.svg)](https://github.com/samuelcatalanz123/leaderboard-go/actions/workflows/ci.yml)
+![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 Una web de récords: envías tu nombre y puntuación y ves el **ranking ordenado**
 (del mayor al menor), con 🥇🥈🥉 para los tres primeros. Hecha en **Go**.
 
